@@ -1,4 +1,4 @@
-/* Custom JavaScript for The Simpsons Ultimate Quiz - Written by Michael J. */
+/* JavaScript for The Simpsons Ultimate Quiz - Written by Michael J. */
 
 // DOM Elements
 const startScreen = document.getElementById('start-screen');
@@ -26,7 +26,7 @@ const comicGuyReply = document.getElementById('comic-guy-reply');
 const feedbackForm = document.getElementById('feedback-form');
 const feedbackConfirmation = document.getElementById('feedback-confirmation');
 
-// Quiz Questions Bank
+// Quiz Questions
 const quizData = [
     {
         question: "What is the name of the bartender in Moe's Tavern?",
@@ -85,16 +85,13 @@ const quizData = [
     }
 ];
 
-// Game State Variables
+// Game Variables
 let shuffledQuestions = [];
 let currentQuestionIndex = 0;
 let score = 0;
 let timerInterval = null;
 let timeLeft = 15;
 
-/**
- * Shuffles an array using the Fisher-Yates algorithm.
- */
 function shuffleArray(array) {
     const copy = [...array];
     for (let i = copy.length - 1; i > 0; i--) {
@@ -220,7 +217,7 @@ function updateScoreDisplay() {
 }
 
 /**
- * Displays final score and tailored Simpsons rank.
+ * Displays final score and rank.
  */
 function endQuiz() {
     clearInterval(timerInterval);
@@ -242,9 +239,6 @@ function endQuiz() {
     finalScoreText.innerText = `You scored ${score} out of ${shuffledQuestions.length}!`;
 }
 
-/**
- * Saves and renders top 5 high scores in localStorage.
- */
 function renderHighScores() {
     const highScores = JSON.parse(localStorage.getItem('simpsonsHighScores')) || [];
     if (highScores.length === 0) {
@@ -295,5 +289,5 @@ feedbackForm.addEventListener('submit', (e) => {
     feedbackForm.reset();
 });
 
-// Initialize Leaderboard on Page Load
+// Loads high score
 renderHighScores();
