@@ -2,7 +2,7 @@
 
 # The-Simpsons-Ultimate-Quiz
 
-![Screenshot of whole webpage](assets/images/fullscreenshot.png)
+![Screenshot of whole webpage](assets/images/wholeimage.png)
 
 The Simpsons Ultimate Quiz delivers an entertaining and fun experience for users interested in exploring the fascinating world of The Simpsons. With its engaging content, user-friendly interface and interactive features. The quiz serves as an enjoyable platform for Simpsons enthusiasts to test their knowledge and learn new facts.
 
@@ -211,7 +211,7 @@ I have used web accessibility evaluation tool WAVE Tool which helps to determine
 ### WAVE
 
 In addition to WAVE testing, I have tested my webpage for color contrast accessibility on Color Contrast Accessibility Validator.
-![wave image](assets/images/wave1.png)
+![wave image](assets/images/wave.png)
 
 
 
